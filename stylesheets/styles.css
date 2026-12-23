@@ -261,6 +261,12 @@ footer {
   }
 }
 
+/* Niveles de clases (sección Docencia) */
+section h3 + h4 {
+  margin-top:-8px;
+  margin-bottom:12px;
+}
+
 /* Tarjetas de clases (sección Docencia) */
 ul.clases {
   list-style:none;
